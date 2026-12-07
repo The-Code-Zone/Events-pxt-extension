@@ -45,7 +45,7 @@ namespace game {
     export function separateOnUpdate(handler: () => void) {
         control.runInBackground( () => {
             game.onUpdate( () => {
-                handler
+                handler();
             })
         })
     }
